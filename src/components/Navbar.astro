@@ -1,14 +1,7 @@
----
-/* Navbar — navegacion principal */
----
 
 <header class="navbar">
   <nav class="navbar__container">
     <a href="/" class="navbar__brand">Yellimo Seguros</a>
-
-    <button class="navbar__toggle" aria-label="Abrir menu" aria-expanded="false">
-      &#9776;
-    </button>
 
     <ul class="navbar__links">
       <li><a href="/quienes-somos">Quienes somos</a></li>
@@ -44,15 +37,6 @@
     letter-spacing: 0.5px;
   }
 
-  .navbar__toggle {
-    display: none;
-    background: none;
-    border: none;
-    color: #ffffff;
-    font-size: 1.5rem;
-    cursor: pointer;
-  }
-
   .navbar__links {
     display: flex;
     gap: 2rem;
@@ -67,40 +51,4 @@
   .navbar__links a:hover {
     opacity: 0.8;
   }
-
-  /* Responsive: mobile */
-  @media (max-width: 640px) {
-    .navbar__toggle {
-      display: block;
-    }
-
-    .navbar__links {
-      display: none;
-      flex-direction: column;
-      position: absolute;
-      top: 60px;
-      left: 0;
-      right: 0;
-      background-color: var(--color-primary);
-      padding: 1rem var(--spacing);
-      gap: 1rem;
-    }
-
-    .navbar__links.active {
-      display: flex;
-    }
-  }
 </style>
-
-<script>
-  // Menu hamburguesa para mobile
-  const toggle = document.querySelector('.navbar__toggle');
-  const links = document.querySelector('.navbar__links');
-
-  if (toggle && links) {
-    toggle.addEventListener('click', () => {
-      const isOpen = links.classList.toggle('active');
-      toggle.setAttribute('aria-expanded', String(isOpen));
-    });
-  }
-</script>
