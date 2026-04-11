@@ -1,11 +1,235 @@
 ---
-import Welcome from '../components/Welcome.astro';
 import Layout from '../layouts/Layout.astro';
-
-// Welcome to Astro! Wondering what to do next? Check out the Astro documentation at https://docs.astro.build
-// Don't want to use any of this? Delete everything in this file, the `assets`, `components`, and `layouts` directories, and start fresh.
 ---
 
-<Layout>
-	<Welcome />
+<Layout title="Yellimo Seguros — Inicio">
+  <!-- Hero -->
+  <section class="hero">
+    <div class="hero__container">
+      <h1>Yellimo Seguros</h1>
+      <p class="hero__subtitle">Produccion de seguros</p>
+      <p class="hero__tagline">
+        Asesoramiento integral en seguros para personas y empresas,
+        con la confianza y respaldo del Estudio Yellimo &amp; Asociados.
+      </p>
+      <a href="/coberturas" class="hero__cta">Ver coberturas</a>
+    </div>
+  </section>
+
+  <!-- Resumen de servicios -->
+  <section class="servicios">
+    <div class="servicios__container">
+      <h2>Que ofrecemos</h2>
+      <div class="servicios__grid">
+        <div class="servicios__card">
+          <h3>Seguros de automotores</h3>
+          <p>
+            Cobertura para vehiculos particulares y comerciales. Responsabilidad civil,
+            robo, incendio y asistencia en ruta.
+          </p>
+        </div>
+        <div class="servicios__card">
+          <h3>Vida y accidentes personales</h3>
+          <p>
+            Proteccion para vos y tu familia. Seguros individuales y colectivos
+            con opciones de ahorro.
+          </p>
+        </div>
+        <div class="servicios__card">
+          <h3>Comercios e industrias</h3>
+          <p>
+            Cobertura para tu negocio: incendio, robo, responsabilidad civil,
+            y seguros tecnicos.
+          </p>
+        </div>
+        <div class="servicios__card">
+          <h3>Consorcios</h3>
+          <p>
+            Cobertura obligatoria y complementaria para edificios
+            de propiedad horizontal segun Ley 13.512.
+          </p>
+        </div>
+        <div class="servicios__card">
+          <h3>ART y riesgos del trabajo</h3>
+          <p>
+            Asesoramiento en contratacion de ART, analisis de alicuotas
+            y gestion de siniestros laborales.
+          </p>
+        </div>
+        <div class="servicios__card">
+          <h3>Asesoramiento personalizado</h3>
+          <p>
+            Analizamos tu situacion particular para recomendarte
+            unicamente las coberturas que necesitas.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Bloque de confianza -->
+  <section class="confianza">
+    <div class="confianza__container">
+      <h2>Por que elegirnos</h2>
+      <div class="confianza__grid">
+        <div class="confianza__item">
+          <p class="confianza__numero">+15</p>
+          <p>años de trayectoria profesional</p>
+        </div>
+        <div class="confianza__item">
+          <p class="confianza__numero">5</p>
+          <p>ramas de seguros disponibles</p>
+        </div>
+        <div class="confianza__item">
+          <p class="confianza__numero">100%</p>
+          <p>asesoramiento personalizado</p>
+        </div>
+      </div>
+    </div>
+  </section>
 </Layout>
+
+<style is:global>
+  /* Hero */
+  .hero {
+    background-color: var(--color-primary);
+    color: #ffffff;
+    padding: 5rem var(--spacing);
+    text-align: center;
+  }
+
+  .hero__container {
+    max-width: var(--max-width);
+    margin: 0 auto;
+  }
+
+  .hero h1 {
+    font-size: 2.5rem;
+    margin-bottom: 0.5rem;
+    letter-spacing: 1px;
+  }
+
+  .hero__subtitle {
+    font-size: 1.15rem;
+    opacity: 0.85;
+    margin-bottom: 1.5rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+  }
+
+  .hero__tagline {
+    font-size: 1.05rem;
+    max-width: 550px;
+    margin: 0 auto 2rem;
+    line-height: 1.7;
+    opacity: 0.9;
+  }
+
+  .hero__cta {
+    display: inline-block;
+    padding: 0.75rem 2rem;
+    border: 2px solid #ffffff;
+    color: #ffffff;
+    font-size: 0.95rem;
+    font-weight: 600;
+    border-radius: 4px;
+    transition: background-color 0.2s, color 0.2s;
+  }
+
+  .hero__cta:hover {
+    background-color: #ffffff;
+    color: var(--color-primary);
+  }
+
+  /* Servicios */
+  .servicios {
+    padding: 3.5rem var(--spacing);
+  }
+
+  .servicios__container {
+    max-width: var(--max-width);
+    margin: 0 auto;
+  }
+
+  .servicios h2 {
+    color: var(--color-primary);
+    font-size: 1.5rem;
+    margin-bottom: 1.5rem;
+    text-align: center;
+  }
+
+  .servicios__grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 1.5rem;
+  }
+
+  .servicios__card {
+    border: 1px solid var(--color-border);
+    border-radius: 4px;
+    padding: 1.5rem;
+  }
+
+  .servicios__card h3 {
+    color: var(--color-primary);
+    font-size: 1.05rem;
+    margin-bottom: 0.5rem;
+  }
+
+  .servicios__card p {
+    color: var(--color-text-light);
+    font-size: 0.9rem;
+    line-height: 1.6;
+  }
+
+  /* Confianza */
+  .confianza {
+    background-color: var(--color-bg-alt);
+    padding: 3.5rem var(--spacing);
+  }
+
+  .confianza__container {
+    max-width: var(--max-width);
+    margin: 0 auto;
+    text-align: center;
+  }
+
+  .confianza h2 {
+    color: var(--color-primary);
+    font-size: 1.5rem;
+    margin-bottom: 2rem;
+  }
+
+  .confianza__grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 2rem;
+  }
+
+  .confianza__item {
+    padding: 1rem;
+  }
+
+  .confianza__numero {
+    font-size: 2.25rem;
+    font-weight: 700;
+    color: var(--color-primary);
+    margin-bottom: 0.25rem;
+  }
+
+  .confianza__item p {
+    color: var(--color-text-light);
+    font-size: 0.9rem;
+  }
+
+  /* Responsive */
+  @media (max-width: 640px) {
+    .hero h1 {
+      font-size: 1.8rem;
+    }
+
+    .hero__tagline {
+      font-size: 0.95rem;
+    }
+  }
+</style>

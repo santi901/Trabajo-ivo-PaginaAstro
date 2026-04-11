@@ -1,0 +1,116 @@
+---
+import Layout from '../layouts/Layout.astro';
+---
+
+<Layout title="Contacto — Yellimo Seguros">
+  <section class="page-header">
+    <div class="page-header__container">
+      <h1>Contacto</h1>
+    </div>
+  </section>
+
+  <section class="contenido">
+    <div class="contenido__container">
+      <div class="contacto__grid">
+        <div class="contacto__item">
+          <h2>Direccion</h2>
+          <p>Av. Federico Lacroze 3080</p>
+          <p>Piso 4° "A"</p>
+          <p>Ciudad Autonoma de Buenos Aires</p>
+          <p>Argentina</p>
+        </div>
+
+        <div class="contacto__item">
+          <h2>Profesional</h2>
+          <p>Dra. Mariana Yellimo</p>
+          <p>Contadora Publica</p>
+          <p>Productora de Seguros</p>
+          <h2>Correo electronico</h2>
+          <p>info@estudioyellimo.com</p>
+        </div>
+
+        <div class="contacto__item">
+          <h2>Horario de atencion</h2>
+          <p>Lunes a viernes</p>
+          <p>9:00 a 18:00 hs</p>
+        </div>
+      </div>
+
+      <div class="contacto__nota">
+        <p>
+          Para consultas sobre coberturas o solicitar una cotizacion,
+          comunicate con nosotros en el horario de atencion indicado.
+          Te asesoramos sin compromiso.
+        </p>
+      </div>
+    </div>
+  </section>
+</Layout>
+
+<style is:global>
+  .page-header {
+    background-color: var(--color-primary);
+    color: #ffffff;
+    padding: 3rem var(--spacing);
+    text-align: center;
+  }
+
+  .page-header__container {
+    max-width: var(--max-width);
+    margin: 0 auto;
+  }
+
+  .page-header h1 {
+    font-size: 2rem;
+  }
+
+  .contenido {
+    padding: 3rem var(--spacing);
+  }
+
+  .contenido__container {
+    max-width: var(--max-width);
+    margin: 0 auto;
+  }
+
+  .contacto__grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+  }
+
+  .contacto__item h2 {
+    color: var(--color-primary);
+    font-size: 1.15rem;
+    margin-bottom: 0.75rem;
+  }
+
+  .contacto__item h2 + p + p + p + h2,
+  .contacto__item h2 + p + h2 {
+    margin-top: 1.5rem;
+  }
+
+  @media (max-width: 640px) {
+    .contacto__grid {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  .contacto__item p {
+    color: var(--color-text-light);
+    margin-bottom: 0.25rem;
+    line-height: 1.7;
+  }
+
+  .contacto__nota {
+    margin-top: 3rem;
+    padding-top: 2rem;
+    border-top: 1px solid var(--color-border);
+  }
+
+  .contacto__nota p {
+    color: var(--color-text-light);
+    max-width: 600px;
+    line-height: 1.7;
+  }
+</style>

@@ -1,0 +1,98 @@
+---
+import Layout from '../layouts/Layout.astro';
+---
+
+<Layout title="Quienes somos — Yellimo Seguros">
+  <section class="page-header">
+    <div class="page-header__container">
+      <h1>Quienes somos</h1>
+    </div>
+  </section>
+
+  <section class="contenido">
+    <div class="contenido__container">
+      <h2>El estudio</h2>
+      <p>
+        <strong>Yellimo Seguros</strong> es la rama de produccion de seguros del
+        Estudio Yellimo &amp; Asociados, a cargo de la <strong>Dra. Mariana Yellimo</strong>.
+        El estudio tiene sede en la Ciudad Autonoma de Buenos Aires y brinda
+        servicios profesionales a personas y empresas.
+      </p>
+      <p>
+        Con mas de 15 anos de trayectoria en el asesoramiento contable e impositivo,
+        el estudio amplio sus servicios hacia la produccion de seguros para ofrecer
+        a sus clientes una cobertura integral de sus necesidades patrimoniales.
+      </p>
+
+      <h2>Nuestra filosofia</h2>
+      <p>
+        Nuestro enfoque se basa en el asesoramiento personalizado: analizamos la
+        situacion particular de cada cliente para recomendar las coberturas que
+        realmente necesita, sin vender productos innecesarios.
+      </p>
+      <p>
+        Creemos que un buen seguro no es el mas caro, sino el que se ajusta a tu
+        realidad. Por eso trabajamos con multiples companias aseguradoras para
+        encontrar la mejor relacion entre cobertura, servicio y precio.
+      </p>
+
+      <h2>Trayectoria profesional</h2>
+      <p>
+        La Dra. Mariana Yellimo es contadora publica y productora de seguros
+        matriculada. Su formacion contable le permite ofrecer un enfoque integral
+        que combina la proteccion patrimonial con la planificacion financiera e
+        impositiva de cada cliente.
+      </p>
+      <p>
+        El estudio atiende tanto a particulares como a pymes, monotributistas
+        y consorcios de propiedad horizontal, siempre con un trato cercano y
+        profesional.
+      </p>
+    </div>
+  </section>
+</Layout>
+
+<style is:global>
+  .page-header {
+    background-color: var(--color-primary);
+    color: #ffffff;
+    padding: 3rem var(--spacing);
+    text-align: center;
+  }
+
+  .page-header__container {
+    max-width: var(--max-width);
+    margin: 0 auto;
+  }
+
+  .page-header h1 {
+    font-size: 2rem;
+  }
+
+  .contenido {
+    padding: 3rem var(--spacing);
+  }
+
+  .contenido__container {
+    max-width: var(--max-width);
+    margin: 0 auto;
+  }
+
+  .contenido__container h2 {
+    color: var(--color-primary);
+    font-size: 1.3rem;
+    margin-top: 2rem;
+    margin-bottom: 0.75rem;
+  }
+
+  .contenido__container h2:first-child {
+    margin-top: 0;
+  }
+
+  .contenido__container p {
+    color: var(--color-text-light);
+    max-width: 700px;
+    margin-bottom: 0.75rem;
+    line-height: 1.7;
+  }
+</style>

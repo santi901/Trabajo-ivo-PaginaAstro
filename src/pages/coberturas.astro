@@ -1,0 +1,83 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Accordion from '../components/Accordion.astro';
+
+const coberturas = [
+  {
+    titulo: 'Seguros de automotores',
+    contenido:
+      'Cobertura integral para vehiculos particulares y comerciales. Incluye responsabilidad civil, robo, incendio, destruccion total y parcial, y asistencia en ruta. Trabajamos con las principales aseguradoras del mercado para ofrecerte la mejor relacion precio-cobertura.',
+  },
+  {
+    titulo: 'Seguros de vida y accidentes personales',
+    contenido:
+      'Proteccion para vos y tu familia. Seguros de vida individual y colectivo, accidentes personales, y seguros de sepelio. Opciones con ahorro e inversion. Asesoramiento personalizado segun tu situacion familiar y patrimonial.',
+  },
+  {
+    titulo: 'Seguros para comercios e industrias',
+    contenido:
+      'Cobertura para tu negocio: incendio de edificio y contenido, robo, responsabilidad civil comprensiva, cristales, y seguros tecnicos. Tambien ofrecemos seguros de caucion y de credito para operaciones comerciales.',
+  },
+  {
+    titulo: 'Seguros para consorcios',
+    contenido:
+      'Cobertura obligatoria y complementaria para edificios de propiedad horizontal. Incluye incendio de partes comunes, responsabilidad civil, robo de instalaciones, y seguros para personal de maestranza segun Ley 13.512.',
+  },
+  {
+    titulo: 'ART y riesgos del trabajo',
+    contenido:
+      'Asesoramiento en la contratacion de Aseguradoras de Riesgos del Trabajo (ART). Analisis de alicuotas, seguimiento de siniestralidad, y acompanamiento en la gestion de accidentes laborales conforme la Ley 24.557 y sus modificatorias.',
+  },
+];
+---
+
+<Layout title="Coberturas — Yellimo Seguros">
+  <section class="page-header">
+    <div class="page-header__container">
+      <h1>Coberturas</h1>
+    </div>
+  </section>
+
+  <section class="contenido">
+    <div class="contenido__container">
+      <p class="contenido__intro">
+        Ofrecemos asesoramiento en diversas ramas del seguro. Hace click en cada
+        cobertura para conocer mas detalles.
+      </p>
+      <Accordion items={coberturas} />
+    </div>
+  </section>
+</Layout>
+
+<style is:global>
+  .page-header {
+    background-color: var(--color-primary);
+    color: #ffffff;
+    padding: 3rem var(--spacing);
+    text-align: center;
+  }
+
+  .page-header__container {
+    max-width: var(--max-width);
+    margin: 0 auto;
+  }
+
+  .page-header h1 {
+    font-size: 2rem;
+  }
+
+  .contenido {
+    padding: 3rem var(--spacing);
+  }
+
+  .contenido__container {
+    max-width: var(--max-width);
+    margin: 0 auto;
+  }
+
+  .contenido__intro {
+    color: var(--color-text-light);
+    margin-bottom: 1.5rem;
+    max-width: 700px;
+  }
+</style>
